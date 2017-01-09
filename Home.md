@@ -18,6 +18,8 @@ Questa parte di codice viene inserita prima della creazione del socket, appunto 
 
 #socketWorker.java
 
+#serverTestoMultiThreaded.java
+ ServerTesto MultiThreaded.java Server che attende per richieste di connessioni da Clients e li gestisce in modo contemporaneo generando un socket "worker" per ogni connessione.
 
 
 
