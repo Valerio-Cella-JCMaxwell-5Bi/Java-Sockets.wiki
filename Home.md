@@ -16,6 +16,8 @@ Adesso andremo ad analizzarli nello specifico:
 Abbiamo aggiunto la possibilità di inserire un nickname che viene richiesto ad ogni accesso all'utente, mediante l'utilizzo di un BufferedReader ed il comando ".readLine", che appunto legge la linea corrente(riga 30-35).
 Questa parte di codice viene inserita prima della creazione del socket, appunto per far vedere in seguito grazie al comando " out.println(nick)" (riga 63).
 
+#socketWorker.java
+
 
 
 
