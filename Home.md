@@ -24,6 +24,9 @@ Questa parte di codice viene inserita prima della creazione del socket, appunto 
 
 #serverTestoMultiThreaded.java
  ServerTesto MultiThreaded.java Server che attende per richieste di connessioni da Clients e li gestisce in modo contemporaneo generando un socket "worker" per ogni connessione.
+La variabile lista è stata dichiara static perchè una variabile statica e' locale ad una particolare funzione. 
+E' inizializzata una sola volta, la prima volta che tale funzione viene chiamata e il suo valore resta inalterato quando si esce dalla funzione, per cui quando si richiama nuovamente la funzione tale variabile ha ancora il valore
+assegnatogli precedentemente 
 
 #listener.java
 Listener.java e' una classe "runnable" che serve ad agire quando il Client riceve testo dal Server.
